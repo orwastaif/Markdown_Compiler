@@ -1,0 +1,27 @@
+{
+  "name": "markdown_compiler",
+  "version": "1.0.0",
+  "description": "My thesis in computer science at the Technical University of Würzburg-Schweinfurt entitled “Development of a bidirectional parser for structured teaching materials in Markdown format”",
+  "main": "index.js",
+  "type": "module",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://orwastaif@github.com/orwastaif/Markdown_Compiler.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/orwastaif/Markdown_Compiler/issues"
+  },
+  "homepage": "https://github.com/orwastaif/Markdown_Compiler#readme",
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
